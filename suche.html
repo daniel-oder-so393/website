@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Suche</title>
+<style>body{font-family:"Times New Roman",Times,serif;max-width:700px;margin:20px auto;padding:0 10px}</style></head>
+<body>
+<p><a href="index.html">Home</a> | <a href="projekte.html">Projekte</a> | <a href="artikel.html">Artikel</a> | <a href="ueber.html">&Uuml;ber</a> |
+<form action="suche.html" style="display:inline"><input name="q" placeholder="Suche..."> <input type="submit" value="Los"></form></p>
+<hr>
+<h1>Suche</h1>
+<ul id="r"></ul>
+<script>
+// shortcut: searches only these pages; schreiben.py adds new articles here
+var pages = {"index.html":"Home","projekte.html":"Projekte","artikel.html":"Artikel","ueber.html":"Über",
+// NEUE-ARTIKEL
+};
+var q = (new URLSearchParams(location.search).get("q") || "").trim().toLowerCase();
+var r = document.getElementById("r");
+document.querySelector("input[name=q]").value = q;
+if (!q) r.innerHTML = "<li>Bitte einen Suchbegriff eingeben.</li>";
+else Promise.all(Object.keys(pages).map(function (p) {
+  return fetch(p).then(function (res) { return res.text(); }).then(function (html) {
+    var body = new DOMParser().parseFromString(html, "text/html").body;
+    body.querySelector("p").remove(); // skip nav so every page doesn't match "Projekte" etc.
+    return body.textContent.toLowerCase().includes(q) ? p : null;
+  });
+})).then(function (hits) {
+  hits = hits.filter(Boolean);
+  r.innerHTML = "";
+  if (!hits.length) r.innerHTML = "<li>Nichts gefunden.</li>";
+  hits.forEach(function (p) {
+    var li = document.createElement("li"), a = document.createElement("a");
+    a.href = p; a.textContent = pages[p]; li.appendChild(a); r.appendChild(li);
+  });
+});
+</script>
+<hr>
+<p><small>Zuletzt aktualisiert: Dezember 2026</small></p>
+</body>
+</html>
