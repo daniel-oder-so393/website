@@ -1,0 +1,21 @@
+Origin: daniel-oder-so393
+Label: daniel-oder-so393
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Pakete fuer Rootful-Jailbreaks (iphoneos-arm)
+Date: Wed, 23 Dec 2026 21:31:51 UTC
+MD5Sum:
+ 4a3227ad94c0789ff19484c88d1a0211 650 Packages
+ f02384364ad40d42edafd426e358ca86 469 Packages.gz
+ 73cc15aaf7a512f47dbcb17baf1aa344 526 Packages.bz2
+SHA1:
+ 8e0c8bcaf03ee7f91a7be0f57d8f2782ba75d4ac 650 Packages
+ 89bf8fe163c294e65f7dc78ddee4ad558b7fdd9d 469 Packages.gz
+ bd593ad23419af2c45065b5c6010905a49fa46b0 526 Packages.bz2
+SHA256:
+ b85c2a10afb3d99a6d85aecbb2a7eb50b28cb037e2f3abe40fe1029a5cbe39d6 650 Packages
+ 007941a0b57a3ceae0e552960bee58b0dd3b9df055f3780441305e16261e31e0 469 Packages.gz
+ 417b895c7c66e50bc0d1fc8f9cd1d86f2717ad877441bb241aa8ae6ea7afb6de 526 Packages.bz2
