@@ -1,0 +1,42 @@
+[
+ {
+  "file": "Geldregen.csi",
+  "name": "Geldregen",
+  "de": "Rund um dich fallen ständig Geldbündel auf den Boden.",
+  "en": "Bundles of cash keep dropping around you.",
+  "date": "2026-12-23",
+  "size": 120
+ },
+ {
+  "file": "Disko-Himmel.csi",
+  "name": "Disko-Himmel",
+  "de": "Uhrzeit und Himmel wechseln mehrmals pro Sekunde. Achtung: Das flackert stark!",
+  "en": "Time and sky change several times a second. Warning: strong flashing!",
+  "date": "2026-12-23",
+  "size": 62
+ },
+ {
+  "file": "Fluchtgeld.csi",
+  "name": "Fluchtgeld",
+  "de": "Vier Sterne, solange es läuft. Alle zehn Sekunden auf der Flucht gibt es 500 Dollar.",
+  "en": "Four stars while it runs. Every ten seconds on the run pays 500 dollars.",
+  "date": "2026-12-23",
+  "size": 98
+ },
+ {
+  "file": "Kreisel-Auto.csi",
+  "name": "Kreisel-Auto",
+  "de": "Im Fahrzeug oben in die Bildmitte tippen und halten: Das Auto dreht sich wie ein Kreisel.",
+  "en": "In a vehicle, hold the top middle of the screen to spin like a top.",
+  "date": "2026-12-23",
+  "size": 106
+ },
+ {
+  "file": "Taschengeld.csa",
+  "name": "Taschengeld",
+  "de": "Startet mit dem Spielstand und gibt dir jede Minute 100 Dollar.",
+  "en": "Starts with the game and gives you 100 dollars every minute.",
+  "date": "2026-12-23",
+  "size": 44
+ }
+]
