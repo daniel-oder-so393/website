@@ -1,0 +1,124 @@
+[
+ {
+  "name": "Überfälle von Papacito555",
+  "author": "Papacito555",
+  "source": "GitHub",
+  "page": "https://github.com/Papacito555/GRAND-THEFT-AUTO-SAN-ANDREAS-MODS",
+  "stars": 1,
+  "date": "2022-05-13",
+  "cat": "Welt",
+  "rank": 100,
+  "de": "Kleine Schießereien: Schwer bewaffnete Gegner erwarten dich an bestimmten Orten.",
+  "en": "Small shootouts: heavily armed enemies wait for you in certain places.",
+  "long_de": "Kleine Schießereien: Schwer bewaffnete Gegner erwarten dich an bestimmten Orten.\n\nDie Skripte sind für den PC geschrieben, nutzen aber nur Befehle, die es auch auf dem iPad gibt. Sie laufen immer mit und lassen sich unter Skripte, CSA ausschalten.",
+  "long_en": "Small shootouts: heavily armed enemies wait for you in certain places.\n\nWritten for PC, but they only use commands the iPad knows too. They always run and can be switched off under Scripts, CSA.",
+  "files": [
+   {
+    "name": "Aliens Area 51 CLEO Mod.cs",
+    "url": "https://raw.githubusercontent.com/Papacito555/GRAND-THEFT-AUTO-SAN-ANDREAS-MODS/HEAD/Misiones%20GTA%20SA%20by%20Papacito555/Aliens%20Area%2051%20CLEO%20Mod.cs",
+    "size": 18305,
+    "info_de": "Männer mit Miniguns bei Area 51",
+    "info_en": "Men with miniguns at Area 51"
+   },
+   {
+    "name": "Aliens Area 51 HARDCORE.cs",
+    "url": "https://raw.githubusercontent.com/Papacito555/GRAND-THEFT-AUTO-SAN-ANDREAS-MODS/HEAD/Misiones%20GTA%20SA%20by%20Papacito555/Aliens%20Area%2051%20HARDCORE.cs",
+    "size": 18910,
+    "info_de": "Das Gleiche in schwer",
+    "info_en": "The same but hard"
+   },
+   {
+    "name": "Alien En La Casa De Ryder 2.cs",
+    "url": "https://raw.githubusercontent.com/Papacito555/GRAND-THEFT-AUTO-SAN-ANDREAS-MODS/HEAD/Misiones%20GTA%20SA%20by%20Papacito555/Alien%20En%20La%20Casa%20De%20Ryder%202.cs",
+    "size": 17821,
+    "info_de": "Ein Gegner mit Minigun vor Ryders Haus",
+    "info_en": "One enemy with a minigun at Ryder’s house"
+   },
+   {
+    "name": "Caribe_tiroteo_prueba.cs",
+    "url": "https://raw.githubusercontent.com/Papacito555/GRAND-THEFT-AUTO-SAN-ANDREAS-MODS/HEAD/Misiones%20GTA%20SA%20by%20Papacito555/Caribe_tiroteo_prueba.cs",
+    "size": 19573,
+    "info_de": "Bande in El Corona, Los Santos",
+    "info_en": "A gang in El Corona, Los Santos"
+   }
+  ]
+ },
+ {
+  "name": "Autopanne",
+  "author": "wooZbr",
+  "source": "GitHub",
+  "page": "https://github.com/wooZbr/BreakCarWhileDriving.cs",
+  "stars": 0,
+  "date": "2020-07-11",
+  "license": "GPL-3.0",
+  "cat": "Fahrzeuge",
+  "rank": 99,
+  "de": "Beim Fahren kann zufällig ein Reifen platzen oder der Motor Feuer fangen.",
+  "en": "While driving, a tyre may burst or the engine may catch fire at random.",
+  "long_de": "Beim Fahren kann zufällig ein Reifen platzen oder der Motor Feuer fangen.\n\nMacht lange Fahrten spannender. Läuft immer mit, ausschalten unter Skripte, CSA.",
+  "long_en": "While driving, a tyre may burst or the engine may catch fire at random.\n\nMakes long drives more exciting. Always runs; switch it off under Scripts, CSA.",
+  "files": [
+   {
+    "name": "BreakCarWhileDriving.cs",
+    "url": "https://raw.githubusercontent.com/wooZbr/BreakCarWhileDriving.cs/HEAD/BreakCarWhileDriving.cs",
+    "size": 207,
+    "info_de": "Läuft immer mit",
+    "info_en": "Always runs"
+   }
+  ]
+ },
+ {
+  "name": "Skripte von Vital",
+  "author": "VitalRus95",
+  "source": "GitHub",
+  "page": "https://github.com/VitalRus95/gta-scripts",
+  "stars": 17,
+  "date": "2026-12-07",
+  "license": "AGPL-3.0",
+  "cat": "Spieler",
+  "rank": 98,
+  "de": "Zufällige Kampfstile und ein Tacho.",
+  "en": "Random fighting styles and a speedometer.",
+  "long_de": "Zufällige Kampfstile und ein Tacho.\n\nDas Projekt enthält viele weitere Mods, die meisten brauchen aber einen PC.",
+  "long_en": "Random fighting styles and a speedometer.\n\nThe project has many more mods, but most of them need a PC.",
+  "files": [
+   {
+    "name": "RandFS.cs",
+    "url": "https://raw.githubusercontent.com/VitalRus95/gta-scripts/HEAD/Sanny%20Builder/Random%20fighting%20styles/RandFS.cs",
+    "size": 18021,
+    "info_de": "CJ kämpft jedes Mal in einem anderen Stil",
+    "info_en": "CJ fights in a different style each time"
+   },
+   {
+    "name": "Speedometer.cs",
+    "url": "https://raw.githubusercontent.com/VitalRus95/gta-scripts/HEAD/Sanny%20Builder/Speedometer/Speedometer.cs",
+    "size": 19467,
+    "info_de": "Tacho links unten, die Farbe wechselt mit dem Tempo",
+    "info_en": "Speedometer whose colour changes with speed"
+   }
+  ]
+ },
+ {
+  "name": "Gangs mit schweren Waffen",
+  "author": "jpa102",
+  "source": "GitHub",
+  "page": "https://github.com/jpa102/gtasa_scripts",
+  "stars": 1,
+  "date": "2025-11-11",
+  "cat": "Personen",
+  "rank": 97,
+  "de": "Gibt allen Gangs Schrotflinten, Tec-9 und andere starke Waffen.",
+  "en": "Gives all gangs shotguns, Tec-9s and other strong weapons.",
+  "long_de": "Gibt allen Gangs Schrotflinten, Tec-9 und andere starke Waffen.\n\nEinmal unter Skripte starten, das hält bis zum nächsten Laden.",
+  "long_en": "Gives all gangs shotguns, Tec-9s and other strong weapons.\n\nStart it once under Scripts; it lasts until you load again.",
+  "files": [
+   {
+    "name": "Gang Weapons.csi",
+    "url": "https://raw.githubusercontent.com/jpa102/gtasa_scripts/HEAD/user_requests/gang%20weapons%20-%20csi%20format%20for%20UCnyhA_SNuti_B3OVen5kxTQ%20-%20revision%201.csi",
+    "size": 905,
+    "info_de": "Startet über das Menü",
+    "info_en": "Starts from the menu"
+   }
+  ]
+ }
+]
