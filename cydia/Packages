@@ -206,3 +206,19 @@ Description: CLEO-Skripte, Cheats und Mods fuer GTA San Andreas 1.05 (armv7)
 Author: squ1dd13 (Original), 32-Bit-Portierung inoffiziell
 Name: CLEO SA (iOS 6, 32-Bit)
 
+Package: io.github.cleo-ios6
+Version: 0.7.4
+Architecture: iphoneos-arm
+Maintainer: Inoffizielle Portierung <noreply@example.com>
+Depends: mobilesubstrate, firmware (>= 6.0)
+Conflicts: com.squ1dd13.cleo, com.squ1dd13.csios, com.brend0n.gtasa60fps
+Filename: debs/cleo-ios6_0.7.4_iphoneos-arm.deb
+Size: 544540
+MD5sum: eea3ba464c4325330b72ad5c65a81e6d
+SHA1: 5646134b375cba7383c93bd8ec693b1d8c5bae67
+SHA256: 7137cd32fb74ac8df7583625a1e95aabbdec1b7dab731ccb031eb63841747944
+Section: Tweaks
+Description: CLEO-Skripte, Cheats und Mods fuer GTA San Andreas 1.05 (armv7)
+Author: squ1dd13 (Original), 32-Bit-Portierung inoffiziell
+Name: CLEO SA (iOS 6, 32-Bit)
+
