@@ -1,5 +1,19 @@
 [
  {
+  "file": "PC-Testplugin.zip",
+  "name": "PC-Testplugin",
+  "de": "Ein Windows-Plugin (.asi) zum Ausprobieren. Braucht CLEO 0.7.",
+  "en": "A Windows plugin (.asi) to try things out. Needs CLEO 0.7.",
+  "long_de": "Ein Windows-Plugin (.asi) zum Ausprobieren. Braucht CLEO 0.7.\n\nDamit siehst du, ob PC-Plugins auf deinem iPad laufen: Links erscheint eine Tafel mit Leben, Weste und Tempo. Dazu gibt es vier Tasten auf dem Bildschirm: F5 heilt, F6 gibt 5000 Dollar, F7 holt einen Infernus, F8 lässt die Polizei dich vergessen.\n\nNach dem Laden einschalten und das Spiel einmal neu starten, erst dann kann ein Plugin zeichnen. Ort, Größe und Tasten stehen in der INI-Datei und lassen sich im Menü ändern.",
+  "long_en": "A Windows plugin (.asi) to try things out. Needs CLEO 0.7.\n\nIt shows whether PC plugins run on your iPad: a panel on the left shows health, armour and speed. There are four on-screen keys: F5 heals, F6 gives 5000 dollars, F7 spawns an Infernus, F8 makes the police forget you.\n\nSwitch it on after downloading and restart the game once, only then can a plugin draw. Position, size and keys are in the INI file and can be changed in the menu.",
+  "cat": "Werkzeuge",
+  "rank": 90,
+  "author": "CLEO iOS 6",
+  "license": "MIT",
+  "date": "2026-12-25",
+  "size": 2235
+ },
+ {
   "file": "Feuerwerk.csi",
   "name": "Feuerwerk",
   "de": "Raketen steigen vor dir auf und platzen in bunten Sternen.",

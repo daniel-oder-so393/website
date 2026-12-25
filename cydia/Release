@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Pakete fuer Rootful-Jailbreaks (iphoneos-arm)
-Date: Thu, 24 Dec 2026 18:16:12 UTC
+Date: Fri, 25 Dec 2026 00:06:55 UTC
 MD5Sum:
- ff1a921b7628e54456c5ba46ba384ffc 5855 Packages
- a96242c4406dfcf71f9d1219ea511d54 1323 Packages.gz
- bc073f5af1267e0015441d2b135656bc 1596 Packages.bz2
+ ff450326b10926af3853f46b1710b302 6506 Packages
+ 609ef8c16103ace18091c4aeac466100 1425 Packages.gz
+ 1f05ec8ccd05a54b63b0df5385be8118 1697 Packages.bz2
 SHA1:
- 265bf7b861f10e0a5a842b4e78dad67a63fedc8d 5855 Packages
- a23850d5a6918546e32d5e4f496fc647754ad5f9 1323 Packages.gz
- c30eb0b3ada9dd049cae1b233074fca305cc5c03 1596 Packages.bz2
+ 293cf235da39f5c67196668139055ed001f656c6 6506 Packages
+ 10d8a0b560964e613e3b5e22644e302059fd8625 1425 Packages.gz
+ a937d0e63ea5fff9bb09ce08bc8778c9409f06b2 1697 Packages.bz2
 SHA256:
- 79757d52b04492bc42d39eb2a72c3b22818a2408e2e6a39e86bce2fde9c4bd41 5855 Packages
- 9b3f57876791f2d74e1b485248afa137d4e015c6894159e39c0dbadded6ff52d 1323 Packages.gz
- 2cca5480ca36198e5b07b7a5b4c0d491a4ee84b2e10ee9fa47342477d62c6cab 1596 Packages.bz2
+ 86c51c11ba4df65aaa69cc170df11cd28b06251a974892384fab17543082d8e2 6506 Packages
+ dc475f3dfacc381ede689d10c4950e9c3bda45aaba751e15e44e7d4ed2f78209 1425 Packages.gz
+ 7ea507f70d5aa0cc20e047f4ab923c381c9726a3ae35584913793e5e2798eb52 1697 Packages.bz2
