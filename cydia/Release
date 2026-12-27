@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: Pakete fuer Rootful-Jailbreaks (iphoneos-arm)
-Date: Sat, 26 Dec 2026 21:27:03 UTC
+Date: Sun, 27 Dec 2026 13:48:15 UTC
 MD5Sum:
- 289665187dcb6f7e9a3367ec26ea070f 13667 Packages
- 0c6ec898e8dab39b2ed4626d2ae2fc58 2521 Packages.gz
- cb0eefa923320ce0b19d96b254080a3e 2746 Packages.bz2
+ ca2e22e6e52aa68c688366184f9ad6fe 14318 Packages
+ 19f664f30cec38187f0e5fc8e3a76330 2621 Packages.gz
+ 1b56f4095c1b78385a8143f8631b894b 2807 Packages.bz2
 SHA1:
- 855766dafc9d8b4eb3f9345bb20a574a84d624e3 13667 Packages
- a33e36d065cadf6a21bfa61078764832640b37ad 2521 Packages.gz
- 8c42e7d04a43e82c298d23c4966360be08df9ebe 2746 Packages.bz2
+ 2bd78bc94a57994d30751513811e685d2e851778 14318 Packages
+ 7a55c344123f448ccfe1fd2af011d6773e3c477e 2621 Packages.gz
+ b54680724e7585cfc3c0af57248406afc0e91700 2807 Packages.bz2
 SHA256:
- 94dbf1661a598047732bbde4dabdce212abf567a8dd95ccfc4ef734e8f3e6ed8 13667 Packages
- af0b1c36259df7e0304a258839c60a32defe87cc47f2e97499b7a48b9fbc8c83 2521 Packages.gz
- 198c27a1f1dfa8f56650cf86d2f47cc1d82c515c47483800c1da80142ae8a3f9 2746 Packages.bz2
+ 9b9456e58aa9de8ea0fde31edbb8eda216b9149f6b0bfefe2ac47c807b546fb5 14318 Packages
+ 3be54dcfd24e976ecfdaf90e8c63d43204bc5cf26ac47eaf56c726079516ac6b 2621 Packages.gz
+ 4661ff6d208f4d7af6c765fbdd6012535c99f0452c204f3174120f9df78e1029 2807 Packages.bz2
